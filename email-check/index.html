@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free cold email checker: paste your email, see what to fix | Ten a Day</title>
+<meta name="description" content="Paste a cold email and see what stops people replying: stock phrases, a vague opening, a big ask, links, length. Free, no sign-up, nothing leaves your browser.">
+<link rel="canonical" href="https://heishk.github.io/tenaday/email-check/">
+<meta property="og:title" content="Free cold email checker: paste your email, see what to fix | Ten a Day"><meta property="og:description" content="Paste a cold email and see what stops people replying: stock phrases, a vague opening, a big ask, links, length. Free, no sign-up, nothing leaves your browser."><meta property="og:type" content="website"><meta property="og:url" content="https://heishk.github.io/tenaday/email-check/">
+<meta property="og:image" content="https://heishk.github.io/tenaday/assets/store/sprint-2.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Cold email checker","url":"https://heishk.github.io/tenaday/email-check/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Checks a cold email against nine rules and says what to fix first."}</script>
+<link rel="icon" href="/tenaday/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tenaday/assets/site.css">
+</head><body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/tenaday/"><svg viewBox="0 0 140 56" fill="none" stroke="#1F6F4A" stroke-width="6" stroke-linecap="round" aria-hidden="true"><path d="M8 6v44M20 6v44M32 6v44M44 6v44M2 40L50 14"/><path d="M78 6v44M90 6v44M102 6v44M114 6v44M72 40L120 14"/></svg><span>Ten a Day</span></a>
+<nav class="main" aria-label="Main"><a href="/tenaday/check/">Bottleneck Check</a><a href="/tenaday/email-check/" aria-current="page">Email checker</a><a href="/tenaday/sprint/" class="hide-s">Sprint</a><a href="/tenaday/system/" class="hide-s">System</a><a href="/tenaday/done-for-you/" class="hide-s">Done-for-You</a><a href="/tenaday/complete/" class="hide-s">Complete</a><a href="/tenaday/numbers/">Our numbers</a></nav>
+</div></header>
+<main>
+
+<section class="tight"><div class="wrap narrow">
+  <div class="eyebrow">Free · no sign-up</div>
+  <h1>Cold email checker</h1>
+  <p class="lede">Paste the email you are about to send. You get a score out of 100 and the first thing to fix.</p>
+  <p class="small">It runs in your browser. Your email is not sent to us or saved anywhere.</p>
+  <form id="ec" style="margin-top:24px">
+    <label for="es" class="small" style="display:block">Subject line</label>
+    <input id="es" type="text" autocomplete="off" placeholder="booking at northside" style="width:100%;padding:12px 14px;border:1.5px solid var(--rule);border-radius:6px;font:inherit;background:#fff;margin:4px 0 16px">
+    <label for="eb" class="small" style="display:block">Email</label>
+    <textarea id="eb" rows="11" required placeholder="Hi Priya, ..." style="width:100%;padding:12px 14px;border:1.5px solid var(--rule);border-radius:6px;font:inherit;background:#fff;margin:4px 0 0;resize:vertical"></textarea>
+    <div class="btnrow"><button class="btn" type="submit">Check my email</button><button class="btn ghost" type="button" id="exg">Show a good one</button><button class="btn ghost" type="button" id="exb">Show a bad one</button></div>
+  </form>
+  <div id="er" hidden tabindex="-1" aria-live="polite" style="margin-top:36px">
+    <h2 id="et"></h2>
+    <div class="box"><h3>Fix this first</h3><p id="ef"></p></div>
+    <div class="tbl"><table><thead><tr><th>Check</th><th>Points</th><th>What we saw</th></tr></thead><tbody id="ex"></tbody></table></div>
+    <p class="small">The points are our own judgement, based on our reading of 50 Reddit threads about failed cold email and on running outreach ourselves. A high score does not mean you will get replies. The checker cannot see your offer, your list or whether you land in spam.</p>
+    <div class="box" style="border-left-color:var(--gold)"><h3>Good email, still no replies?</h3><p>Then it is probably not the email. The <a href="/tenaday/check/">Bottleneck Check</a> looks at the other four things: your offer, your list, your inbox setup and your follow-ups. Or do it properly for one week with the <a href="/tenaday/sprint/">First Client Sprint</a>, $9.</p></div>
+  </div>
+</div></section>
+<section><div class="wrap narrow">
+  <h2>What it checks</h2>
+  <h3>Is it written for one person?</h3><p>This is worth the most. Of the first 84 emails we wrote for ourselves, 45 were held back by our own check, all for the same reason: they read like a template. If your first line fits the next company on your list, it does not count.</p>
+  <h3>Is the question small?</h3><p>Gong looked at 304,174 cold emails and found that asking whether someone is interested did better than asking for a meeting. "Worth a look?" can be answered from a phone. "Do you have 30 minutes on Thursday?" cannot.</p>
+  <h3>Is it short, and about them?</h3><p>Under 100 words, no links, and more "you" than "we".</p>
+  <h3>Is it legal?</h3><p>In the US a commercial email needs your postal address and a way to opt out. Other countries have their own rules, and some are stricter. This is not legal advice.</p>
+  <h2 style="margin-top:36px">The four lines</h2>
+  <ol><li><strong>What you noticed.</strong> One real thing about their business.</li><li><strong>What it probably costs them.</strong></li><li><strong>What you did for someone similar.</strong> If you have nobody yet, offer a small sample.</li><li><strong>One small question.</strong></li></ol>
+</div></section>
+<script src="/tenaday/assets/email-check.js"></script>
+<script>
+const $=i=>document.getElementById(i);
+const EX={g:['booking at northside','Hi Priya,\n\nYour booking page asks new patients to call, and three of your recent reviews mention waiting on hold. That usually means some new patients give up before they ever book.\n\nWe set up online booking for a two-practitioner clinic in Leeds last spring, and their phone queue roughly halved.\n\nWould it be useful if I sent a two-minute sketch of how it could look for Northside?\n\nSam Carter\n12 Example Street, Leeds LS1 1AA\nNot relevant? Reply "no" and I won\'t write again.'],b:['Quick question!!','Hi there,\n\nI hope this email finds you well. My name is Sam and I came across your website and was really impressed. We are a leading digital agency and we help businesses boost their revenue with our cutting-edge marketing solutions. We offer SEO, web design, social media and paid ads.\n\nI would love to hop on a 30-minute call this week to show you how we can 10x your growth! Here is my calendar: https://example.com/sam\n\nBest,\nSam']};
+for(const[k,b]of[['g','exg'],['b','exb']])$(b).onclick=()=>{$('es').value=EX[k][0];$('eb').value=EX[k][1];go()};
+function go(){const r=checkEmail($('es').value,$('eb').value);const low=r.checks[0];$('et').textContent=r.score+' out of 100';$('ef').textContent=low.points===low.max?'Nothing obvious. Read it aloud once, then send it.':low.text;const t=$('ex');t.textContent='';for(const c of r.checks){const tr=document.createElement('tr');for(const v of[c.name,c.points+' / '+c.max,c.text]){const td=document.createElement('td');td.textContent=v;tr.append(td)}t.append(tr)}$('er').hidden=false;$('er').focus()}
+$('ec').addEventListener('submit',e=>{e.preventDefault();if($('eb').value.trim())go()});
+</script>
+</main>
+<footer class="site"><div class="wrap">
+<div>© 2026 Ten a Day · 10100 Venice Blvd, Culver City, CA 90232<br>Questions: <a href="mailto:hurvinkrezn@gmail.com">hurvinkrezn@gmail.com</a></div>
+<div><a href="/tenaday/email-check/">Free cold email checker</a> · <a href="/tenaday/numbers/">Where our numbers come from</a> · <a href="/tenaday/blog/">Blog</a> · <a href="/tenaday/privacy/">Privacy</a> · <a href="/tenaday/opt-out/">Opt out</a></div>
+</div></footer>
+</body></html>

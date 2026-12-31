@@ -1,0 +1,18 @@
+# Ten a Day
+
+> Cold outreach method for small agencies, freelancers and consultants: ten researched emails a day from your own inbox. Guides, a tracker and a done-for-you option. One-time prices.
+
+## Free
+- [Cold email checker](https://heishk.github.io/tenaday/email-check/): paste a cold email, get a score and the first thing to fix. Runs in the browser.
+- [Bottleneck Check](https://heishk.github.io/tenaday/check/): 25 questions that show which part of your outreach is failing.
+- [Our numbers](https://heishk.github.io/tenaday/numbers/): our own results and the source of every statistic we use.
+
+## Products
+- [First Client Sprint](https://heishk.github.io/tenaday/sprint/): $9
+- [Ten a Day: The System](https://heishk.github.io/tenaday/system/): $29
+- [Done-for-You 25](https://heishk.github.io/tenaday/done-for-you/): $79
+- [Ten a Day: Complete](https://heishk.github.io/tenaday/complete/): $149
+
+## Blog
+- [Why your cold email still sounds like a template](https://heishk.github.io/tenaday/blog/cold-email-sounds-like-a-template/): 45 of our own 84 cold emails were held back for reading like a template. The first line was fine. One shared paragraph was the problem, and here is what we wrote instead.
+- [Why cold emails get no replies: what 50 Reddit threads agree on](https://heishk.github.io/tenaday/blog/why-cold-emails-get-no-replies/): We tagged 437 Reddit posts about winning clients and read 50 threads with their comments. The usual fix was the offer, and only 2 threads said to send more.
