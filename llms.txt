@@ -14,6 +14,7 @@
 - [Ten a Day: Complete](https://heishk.github.io/tenaday/complete/): $149
 
 ## Blog
+- [Cold email examples for web design clients: three versions of the same email](https://heishk.github.io/tenaday/blog/cold-email-examples-web-design-clients/): One web designer, one roofing company, three emails. What is wrong with the first two, why the third is worth sending, and a way to find your own first line in ten minutes.
 - [How many cold emails does it take to get a client?](https://heishk.github.io/tenaday/blog/how-many-cold-emails-to-get-a-client/): The sum, worked through with three published reply rates, plus how many emails you need to send before silence means anything.
 - [Why your cold email still sounds like a template](https://heishk.github.io/tenaday/blog/cold-email-sounds-like-a-template/): 45 of our own 84 cold emails were held back for reading like a template. The first line was fine. One shared paragraph was the problem, and here is what we wrote instead.
 - [Why cold emails get no replies: what 50 Reddit threads agree on](https://heishk.github.io/tenaday/blog/why-cold-emails-get-no-replies/): We tagged 437 Reddit posts about winning clients and read 50 threads with their comments. The usual fix was the offer, and only 2 threads said to send more.
